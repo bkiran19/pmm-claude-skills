@@ -69,30 +69,6 @@ The card as one table, then a **do-not-say** list and a **proof plan** (who coll
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic)
-
-| Row | Content | Tag |
-|-----|---------|-----|
-| Launch / tier | Instant feedback with AI, Tier 2, Feb 10, 2027 | `[SYN]` |
-| JTBD | When I finish a screen, I want to catch issues before handoff, so developers don't come back with questions | `[H]` |
-| Persona | Product designers (primary), design leads (secondary) | |
-| Existing solution | Peer review in Figma comments and Slack threads | `[H]` |
-| Pain points | Review waits on a busy lead. Issues surface after dev starts | `[H]` |
-| Value prop | Get instant feedback with AI on your designs in Zeplin. | `[S1]` |
-| Pillars | 1. Feedback before handoff. 2. Feedback where developers already look | |
-| Proof | Proof needed: 1 design-partner quote. Owner: PMM. Due Jan 27 | |
-| Use cases | Final check before "ready for dev." Self-review for junior designers | `[H]` |
-| Enabling features | Instant feedback with AI `[S1]`. Locked snapshots `[S2]` | |
-| 1 sentence | "Get instant feedback with AI on your designs before you hand them off in Zeplin." | |
-| Paragraph | "Zeplin now gives instant AI feedback on your designs. Run it on a final screen, review the notes, then lock the snapshot developers will build from." | `[S1][S2]` |
-| vs Figma | Figma AI capabilities for design review not checked | `[V]` internal |
-
-**Do-not-say:** "Replaces design review." "Catches every issue." "Figma has no AI review."
-
-**Proof plan:** 5 design partners run the feature from Jan 13. PMM collects 1 quote and 1 usage stat by Jan 27. If nothing comes in, launch with capability copy only.
-
----
-
 ## When to use
 - Tier 2–3 launches
 - Refreshing messaging for one feature
