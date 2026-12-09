@@ -76,36 +76,6 @@ For each **audience segment / strategy**, and for each **activity** (channel):
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic, day 30)
-
-**Segment:** eligible enterprise accounts. **Goal:** $300K new qualified expansion pipeline. Exports dated Mar 12, 2027.
-
-| Activity | Customer action | Metric | Type | Target | 30 actual | % | Status |
-|----------|----------------|--------|------|--------|-----------|---|--------|
-| CSM outreach | Account contacted | Accounts | Reach | 80 | 80 | 100% | on track |
-| | Meeting held | Meeting rate | Conversion | 60% | 55% | 92% | watch |
-| | Designer reaches first value | Accounts | Engagement | 40 | 38 | 95% | watch |
-| | Qualified opportunity | Opps | Conversion | 10 | 6 | 60% | **break** |
-| In-app | Announcement seen | Accounts | Reach | 300 | 230 | 77% | **break** |
-| | Clicked "Try it" | Click rate | Conversion | 40% | 35% | 88% | watch |
-| | First value | Accounts | Engagement | 70 | 52 | 74% | break |
-| | Qualified opportunity | Opps | Conversion | 5 | 2 | 40% | break |
-| Email | Delivered | Accounts | Reach | 180 | 180 | 100% | on track |
-| | Opened | Open rate | Reach | 45% | 22% | 49% | **break** |
-| | First value | Accounts | Engagement | 20 | 6 | 30% | break |
-
-60 and 90 day: pending.
-
-**Break list and fixes**
-
-| Channel | First break | Diagnosis | Fix | Owner | Re-read |
-|---------|------------|-----------|-----|-------|---------|
-| CSM | First value → qualified opp | CSMs have no expansion offer to bring after first value `[H]`, consistent with 3 CSM call notes `[B1]` | AE joins the follow-up call within 7 days of first value | Sales enablement | Day 60 |
-| In-app | Announcement seen | Shown only on dashboard. Most designers open screens directly `[H]` | Show on the screen view | PM | Day 60 |
-| Email | Opened | Sent to all design leads, many inactive `[H]` | Send only to leads with a handoff in the last 14 days | Campaigns | Day 60 |
-
----
-
 ## When to use
 - Day 30, 60, 90 after any Tier 1–2 launch
 - When a launch misses its primary goal and nobody knows why
