@@ -76,37 +76,6 @@ Each row: definition, data source, owner, baseline `[M#]`, target `[T]`, observa
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic, day 30)
-
-Release changed at T-2: 80 CSM accounts got access first, and all 420 accounts got access from day 9.
-
-**Funnel (exports dated Mar 12, 2027)**
-
-| Layer | Actual | Target | Source |
-|-------|--------|--------|--------|
-| Eligible accounts | 420 | n/a | `[M1]` frozen Jan 5 |
-| Reached | 310 (74%) | 350 `[T]` | `[M3]` in-app + email logs |
-| First value | 96 (31% of reached) | 20% `[T]` | `[M4]` product analytics |
-| Repeat use (2+ weeks) | 41 | pending target | `[M4]` |
-| New qualified expansion pipeline | 9 opps, $210K | $300K `[T]` | `[M5]` CRM, baseline 6 opps excluded |
-| Closed revenue | pending | n/a | Review May 26 (75-day cycle `[M2]`) |
-| Retention / churn | pending | n/a | Read at day 90 |
-
-**By channel**
-
-| Channel | Reached | First value | Pipeline | Decision |
-|---------|---------|-------------|----------|----------|
-| CSM outreach (80 accts) | 80 | 38 | 6 opps, $160K | **Continue.** Extend to the next 60 accounts |
-| In-app | 230 | 52 | 2 opps, $35K | **Change.** Add a guided first-value step |
-| Email | 180 | 6 | 1 opp, $15K | **Change.** Send only to accounts with a recent handoff |
-| Webinar | 45 attendees | 0 attributable | 0 | **Stop** |
-
-**Stop-or-scale call:** Hold. Activation passed its target (31% vs 20%), but pipeline missed ($210K vs $300K). CSM outreach drives most of the pipeline, so the fix is wider CSM coverage, not more broadcast.
-
-**Validation plan update:** "Fewer review rounds" is still `[H]`. 5 design-partner interviews are scheduled for weeks 5–6. A pass promotes the claim through `positioning-canvas`.
-
----
-
 ## When to use
 - Before launch (contract), then at day 7, day 30 and the sales-cycle review
 - Quarterly launch retros across several launches
