@@ -131,3 +131,9 @@ For each buyer need:
 - **`messaging-house`**: turns Win rows into pillars and keeps Unproven rows internal
 - **`battlecard-builder`**: turns Unproven rows into discovery paths and Incumbent-win rows into concessions
 - **`hypothesis-tree`**: when the test list is long, commit to one Day-1 answer first
+
+## Version
+v1.0
+
+## License
+MIT License - Use freely, share widely, build upon it.
