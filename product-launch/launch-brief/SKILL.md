@@ -90,46 +90,6 @@ State the result at day 30 that triggers each outcome: scale (more budget or a w
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic)
-
-All figures are `[SYN]`. Capability source: S1 = https://zeplin.io/ (lists "Instant feedback with AI", read Dec 9, 2026). How the feature works is `[V]`.
-
-**1. Overview.** Tier 2. The capability is new and goes to existing customers. It isn't a new product, so it isn't Tier 1. Goal: grow expansion revenue in enterprise accounts.
-
-**2. Audience.** Design leads at enterprise accounts on Figma + Zeplin. Trigger: an upcoming release cycle with heavy handoff volume. Internal: CSMs, account executives, support.
-
-**3. Primary goal (cross-sell).**
-
-| Field | Value |
-|-------|-------|
-| Metric | New qualified expansion pipeline from eligible accounts |
-| Qualified | AE-accepted, value assigned, stage 2+ |
-| Eligible cohort | 420 enterprise accounts, frozen Jan 5, 2027 `[M1]` |
-| Baseline | 6 expansion opportunities already open, excluded `[M1]` |
-| Target | $300K new qualified pipeline by day 30 `[T]` |
-| Window | Feb 10 – Mar 12, 2027 |
-| Owner | GTM owner (PMM) |
-
-**4. First-value action.** A designer runs AI feedback on a screen and resolves one flagged item before marking it ready for dev `[H]`. Confirm the exact definition with product.
-
-**5. Launch claim.**
-- External: "Get instant feedback with AI on your designs in Zeplin." `[S1]`
-- Validation plan: "Fewer review rounds before handoff" stays `[H]`. Measure it with 5 design-partner accounts in weeks 1–4.
-
-**6. Channels.** In-app announcement to eligible accounts, CSM outreach to the top 80 accounts, email to design leads, one customer webinar.
-
-**7. Budget.** $25K, 1 PMM full time, 0.5 CS enablement `[SYN]`.
-
-**8. Roles.** GTM owner (PMM), exec sponsor (VP Product), product owner, CS lead, sales enablement, support lead.
-
-**9. Stop-or-scale.**
-- Scale: ≥$300K new qualified pipeline and ≥20% of reached accounts hit first value
-- Hold: $150–299K, or activation under 20%. Fix onboarding, then re-run CSM outreach
-- Stop paid and webinar spend: <$150K. Return to positioning
-
-**10. Assumptions.** No buyer evidence for the outcome claim. 75-day historical expansion cycle `[M2]`.
-
----
 
 ## When to use
 - Any Tier 1–2 launch, before the tracker
