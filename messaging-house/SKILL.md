@@ -1,6 +1,6 @@
 ---
 name: messaging-house
-description: Turn a positioning-canvas output into a messaging house: umbrella message, 3 pillars, and for each pillar a capability line, buyer outcome and proof, each tagged with its source and release status. Capability lines with a source can go external. Outcome lines go external only with buyer evidence. Headline stays "pending" until positioning has a Win. Use after positioning-canvas and before web copy, launch briefs or sales decks.
+description Turn a positioning-canvas output into a messaging house: umbrella message, 3 pillars, and for each pillar a capability line, buyer outcome and proof, each tagged with its source and release status. Capability lines with a source can go external. Outcome lines go external only with buyer evidence. Headline stays "pending" until positioning has a Win. Use after positioning-canvas and before web copy, launch briefs or sales decks.
 ---
 
 # Messaging House
