@@ -83,14 +83,14 @@ DO-NOT-SAY LIST   claims the packet cannot support
 - Without a positioning output (run `positioning-canvas` first)
 - Copy polish on approved messaging (use a copy scorer)
 
-## Version
-v1.0
-
-## License
-MIT License - Use freely, share widely, build upon it.
-
 ---
 
 ## Pairs well with
 - **`positioning-canvas`**: upstream source of verdicts and tests
 - **`battlecard-builder`**: uses the do-not-say list as landmines to avoid
+
+## Version
+v1.0
+
+## License
+MIT License - Use freely, share widely, build upon it.
