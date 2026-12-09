@@ -103,33 +103,6 @@ Flag these:
 
 ---
 
-## Worked example: Zeplin H1 2027 (synthetic)
-
-All launches, dates and scores are `[SYN]`. Capacity: 1 PMM, about 110 launch hours per month.
-
-| Launch | Impact | Diff. | Rev. | Aud. | Score | Tier | Date | Value message |
-|--------|--------|-------|------|------|-------|------|------|---------------|
-| Instant feedback with AI | 2 | 2 | 2 | 2 | 8 | 2 | Feb 10 | "Get instant feedback with AI on your designs in Zeplin." `[S1]` |
-| Delivery workspace for PMs | 3 | 2* | 3 | 3 | 11 → **2** | 2 | Mar 3 | draft |
-| Version Diff refresh | 1 | 1 | 1 | 1 | 4 | 3 | Feb 17 | draft |
-| Teams notifications v2 | 1 | 1 | 1 | 1 | 4 | 3 | Mar 10 | "Design change notifications in Microsoft Teams." `[S2]` |
-| New Enterprise plan | 2 | 1 | 3 | 1 | 7 | 2 | Apr 7 | draft (pricing override) |
-
-\* Differentiation rests on an Unproven row, so the launch can't be Tier 1 and drops to Tier 2.
-
-**Capacity check**
-
-| Month | Launches | Hours | Available | Status |
-|-------|----------|-------|-----------|--------|
-| Feb | T2 + T3 | 58 | 110 | OK |
-| Mar | T2 + T3 | 58 | 110 | OK |
-| Apr | T2 | 50 | 110 | OK |
-
-**Conflicts**
-- AI feedback (Feb 10) and Delivery workspace (Mar 3) both target design leads within 3 weeks. Fix: lead Delivery workspace with PMs, and send design leads one combined email.
-
----
-
 ## When to use
 - Quarterly planning
 - When the roadmap changes and someone asks "does this still fit?"
