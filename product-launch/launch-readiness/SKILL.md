@@ -86,33 +86,6 @@ Each decision names a **decision owner**, a date, and the **next check** for eve
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic, T-2)
-
-| Gate | Status | Evidence |
-|------|--------|----------|
-| Product access | Pass | `[E1]` test accounts on Org and Enterprise plans reach the feature |
-| Access-to-first-value | Pass | `[E2]` recording: CS teammate completes the action in 6 min |
-| Analytics events | **Fail** | `[E3]` first-value event fires, but the account ID property is null. Cohort reporting is impossible |
-| Claims approval | Pass | `[E4]` all lines trace to S1. Outcome claim kept internal |
-| Sales walkthrough | Pass | `[E5]` 8 of 10 AEs recorded. 2 rescheduled for T-1 |
-| Support walkthrough | Pass | `[E6]` FAQ live |
-| Assets | Pass | In-app message, email, webinar deck linked |
-| Rollback plan | n/a | Tier 2 |
-
-**Decision:** Conditional go. Owner: VP Product. Decided Feb 8, 2027.
-
-**Narrower release path:** Launch on Feb 10 to the 80 CSM-managed accounts only. CSMs log first value manually in the CRM. Hold the in-app announcement to all 420 accounts until `[E3]` passes.
-
-**Blockers**
-| Item | Owner | Next check |
-|------|-------|-----------|
-| Account ID on first-value event | Product analytics engineer | Feb 9, retest in staging |
-| 2 AE walkthroughs | Sales enablement | Feb 9 |
-
-**Condition for full release:** `[E3]` passes in production for 48 hours.
-
----
-
 ## When to use
 - T-14 and T-2 for Tier 1–2 launches
 - Any time someone asks "are we ready?"
