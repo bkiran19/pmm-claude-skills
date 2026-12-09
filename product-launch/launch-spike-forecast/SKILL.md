@@ -75,33 +75,6 @@ After the first ~4 weeks, steady-state weekly change should stay within a narrow
 
 ---
 
-## Worked example: Zeplin "Instant feedback with AI" (synthetic)
-
-**Metric:** designers completing the first-value action per week. **Y1 goal:** 1,200 `[T]`.
-
-| | W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 | W9 | W10 | W11 | W12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Raw `[M6]` | 40 | 22 | 18 | 16 | 30 | 15 | 15 | 16 | 16 | 17 | 17 | 18 |
-| Spike: in-app blast (marketing) | 24 | 6 | | | | | | | | | | |
-| Spike: conference demo (external) | | | | | 14 | | | | | | | |
-| **Steady state** | 16 | 16 | 18 | 16 | 16 | 15 | 15 | 16 | 16 | 17 | 17 | 18 |
-| % change | n/a | 0% | 13% | −11% | 0% | −6% | 0% | 7% | 0% | 6% | 0% | 6% |
-
-**Settle check:** pass. W5–W12 stays within ±7%.
-
-**Forecast** (monthly growth 3% `[H]`, based on the W8–W12 steady-state slope)
-
-| | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8 | M9 | M10 | M11 | M12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Steady state | 66 | 62 | 68 | 70 | 72 | 74 | 77 | 79 | 81 | 84 | 86 | 89 |
-| Cumulative | 66 | 128 | 196 | 266 | 338 | 412 | 489 | 568 | 649 | 733 | 819 | 908 |
-
-**Gap:** 1,200 − 908 = **292 designers** short.
-
-**Call:** Close the gap with the in-app fix from `launch-funnel-analysis`. Re-forecast at week 16. If steady state stays under 20 per week, reset the goal at the Q2 review.
-
----
-
 ## When to use
 - Week 8+ after a Tier 1–2 launch
 - Board or QBR question: "will this launch hit its number?"
